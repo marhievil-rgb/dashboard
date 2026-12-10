@@ -1,0 +1,10 @@
+.oferta{
+    color: red;
+    font-weight: 700;
+}
+#destacado{
+width: 250px;
+height: 30px;
+border: solid black;
+background-color: lightyellow;
+}
